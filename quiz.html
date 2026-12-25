@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Quiz informatique interactif proposé par Farah Belghith."
+    >
+
+    <meta name="author" content="Farah Belghith">
+
+    <title>Quiz informatique | Farah Belghith</title>
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    >
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===================== NAVIGATION ===================== -->
+
+    <header class="entete">
+
+        <div class="conteneur navigation">
+
+            <a href="index.html" class="logo">
+                Farah<span>.</span>
+            </a>
+
+            <button
+                type="button"
+                class="menu-bouton"
+                id="menu-button"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false"
+            >
+                <i class="bi bi-list"></i>
+            </button>
+
+            <nav
+                class="liens"
+                id="navbar"
+                aria-label="Navigation principale"
+            >
+                <ul>
+                    <li>
+                        <a href="index.html">Accueil</a>
+                    </li>
+
+                    <li>
+                        <a href="apropos.html">À propos</a>
+                    </li>
+
+                    <li>
+                        <a href="parcours.html">Parcours</a>
+                    </li>
+
+                    <li>
+                        <a href="competences.html">Compétences</a>
+                    </li>
+
+                    <li>
+                        <a href="experiences.html">Expériences</a>
+                    </li>
+
+                    <li>
+                        <a href="evenements.html">Événements</a>
+                    </li>
+
+                    <li>
+                        <a href="matieres.html">Matières</a>
+                    </li>
+
+                    <li>
+                        <a href="passions.html">Passions</a>
+                    </li>
+
+                    <li>
+                        <a href="projets.html">Projets</a>
+                    </li>
+
+                    <li>
+                        <a href="quiz.html" class="actif">
+                            Quiz
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="temoignage.html">Témoignage</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+
+    <main>
+
+        <!-- Bannière -->
+
+        <section class="page-banniere">
+
+            <div class="conteneur">
+
+                <p>Testez vos connaissances</p>
+
+                <h1>Quiz informatique</h1>
+
+                <div class="fil-ariane">
+
+                    <a href="index.html">Accueil</a>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                    <span>Quiz</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================== INTRODUCTION ===================== -->
+
+        <section class="section quiz-introduction-section">
+
+            <div class="conteneur">
+
+                <div class="quiz-introduction">
+
+                    <div class="quiz-principal-icone">
+                        <i class="bi bi-question-circle-fill"></i>
+                    </div>
+
+                    <div>
+
+                        <p class="quiz-libelle">
+                            Développement web et informatique
+                        </p>
+
+                        <h2>Quiz de 12 questions</h2>
+
+                        <p>
+                            Sélectionnez une réponse pour chaque question,
+                            puis cliquez sur le bouton de validation.
+                            Votre note et les réponses correctes seront
+                            affichées à la fin.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="quiz-information">
+
+                    <div class="quiz-information-element">
+
+                        <i class="bi bi-list-ol"></i>
+
+                        <div>
+                            <strong>12 questions</strong>
+                            <span>Une seule réponse par question</span>
+                        </div>
+
+                    </div>
+
+                    <div class="quiz-information-element">
+
+                        <i class="bi bi-star-fill"></i>
+
+                        <div>
+                            <strong>Note sur 12</strong>
+                            <span>Un point par bonne réponse</span>
+                        </div>
+
+                    </div>
+
+                    <div class="quiz-information-element">
+
+                        <i class="bi bi-check2-circle"></i>
+
+                        <div>
+                            <strong>Correction complète</strong>
+                            <span>Réponses affichées après validation</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================== FORMULAIRE DU QUIZ ===================== -->
+
+        <section class="section quiz-section">
+
+            <div class="conteneur">
+
+                <form id="quiz-form" class="quiz-formulaire">
+
+                    <!-- Question 1 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q1"
+                    >
+
+                        <div class="question-numero">01</div>
+
+                        <h3>Que signifie HTML ?</h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q1"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>
+                                    HyperText Markup Language
+                                </span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q1"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>
+                                    HighText Machine Language
+                                </span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q1"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>
+                                    Hyper Transfer Main Language
+                                </span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 2 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q2"
+                    >
+
+                        <div class="question-numero">02</div>
+
+                        <h3>
+                            Quel langage permet de mettre en forme
+                            une page web ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q2"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Java</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q2"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>CSS</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q2"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>SQL</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 3 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q3"
+                    >
+
+                        <div class="question-numero">03</div>
+
+                        <h3>
+                            Quel langage rend une page web interactive ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q3"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>JavaScript</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q3"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>HTML</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q3"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>XML</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 4 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q4"
+                    >
+
+                        <div class="question-numero">04</div>
+
+                        <h3>
+                            Quelle balise HTML permet d'afficher une image ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q4"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>&lt;image&gt;</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q4"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>&lt;photo&gt;</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q4"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>&lt;img&gt;</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 5 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q5"
+                    >
+
+                        <div class="question-numero">05</div>
+
+                        <h3>
+                            Quelle propriété CSS change la couleur du texte ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q5"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>color</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q5"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>background-color</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q5"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>font-style</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 6 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q6"
+                    >
+
+                        <div class="question-numero">06</div>
+
+                        <h3>
+                            Quelle balise HTML permet de créer un lien ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q6"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>&lt;p&gt;</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q6"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>&lt;a&gt;</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q6"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>&lt;href&gt;</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 7 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q7"
+                    >
+
+                        <div class="question-numero">07</div>
+
+                        <h3>
+                            Quelle instruction affiche un message
+                            dans la console JavaScript ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q7"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>console.log()</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q7"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>print.html()</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q7"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>show.console()</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 8 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q8"
+                    >
+
+                        <div class="question-numero">08</div>
+
+                        <h3>
+                            Quel langage est principalement utilisé
+                            avec Spring Boot ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q8"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>CSS</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q8"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Dart</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q8"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Java</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 9 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q9"
+                    >
+
+                        <div class="question-numero">09</div>
+
+                        <h3>
+                            Quel framework permet de créer des applications
+                            mobiles multiplateformes ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q9"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Flutter</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q9"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>MySQL</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q9"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>MongoDB</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 10 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q10"
+                    >
+
+                        <div class="question-numero">10</div>
+
+                        <h3>
+                            Laquelle de ces bases de données est relationnelle ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q10"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>MongoDB</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q10"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>MySQL</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q10"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Firebase</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 11 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q11"
+                    >
+
+                        <div class="question-numero">11</div>
+
+                        <h3>
+                            Quel outil est couramment utilisé pour tester
+                            les API REST ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q11"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Postman</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q11"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Photoshop</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q11"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>PowerPoint</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Question 12 -->
+
+                    <article
+                        class="question-carte"
+                        data-question="q12"
+                    >
+
+                        <div class="question-numero">12</div>
+
+                        <h3>
+                            Quel algorithme est utilisé dans mon projet PFE
+                            pour prédire la demande ?
+                        </h3>
+
+                        <div class="reponses-conteneur">
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q12"
+                                    value="a"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>RSA</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q12"
+                                    value="b"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>XGBoost</span>
+
+                            </label>
+
+                            <label class="reponse-choix">
+
+                                <input
+                                    type="radio"
+                                    name="q12"
+                                    value="c"
+                                >
+
+                                <span class="personnalise-radio"></span>
+
+                                <span>Bubble Sort</span>
+
+                            </label>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Boutons -->
+
+                    <div class="quiz-boutons">
+
+                        <button
+                            type="submit"
+                            class="bouton principal-bouton"
+                        >
+                            <i class="bi bi-check2-circle"></i>
+                            Valider mes réponses
+                        </button>
+
+                        <button
+                            type="reset"
+                            class="bouton quiz-reinitialiser-bouton"
+                            id="quiz-reset"
+                        >
+                            <i class="bi bi-arrow-counterclockwise"></i>
+                            Recommencer
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <!-- Résultat -->
+
+                <section
+                    id="quiz-result"
+                    class="quiz-resultat"
+                    aria-live="polite"
+                ></section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+
+    <footer class="pied">
+
+        <div class="conteneur pied-contenu">
+
+            <a href="index.html" class="logo">
+                Farah<span>.</span>
+            </a>
+
+            <p>
+                &copy;
+                <span id="current-year">2026</span>
+                Farah Belghith. Tous droits réservés.
+            </p>
+
+            <div class="pied-liens">
+
+                <a
+                    href="https://github.com/FarahBelghith2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Profil GitHub"
+                >
+                    <i class="bi bi-github"></i>
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/farah-belghith-3179a4334/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Profil LinkedIn"
+                >
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a
+                    href="mailto:farah.belghith.9@gmail.com"
+                    aria-label="Envoyer un email"
+                >
+                    <i class="bi bi-envelope-fill"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Retour en haut -->
+
+    <a
+        href="#"
+        class="retour-vers-haut"
+        aria-label="Retour en haut"
+    >
+        <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript commun -->
+
+    <script src="js/main.js"></script>
+
+    <!-- JavaScript du quiz -->
+
+    <script src="js/quiz.js"></script>
+
+</body>
+
+</html>

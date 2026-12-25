@@ -1,0 +1,1998 @@
+/* ===================== 01. STYLE GENERAL ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f8fa;
+    color: #334155;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+.conteneur {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 90px 0;
+    border-top: 1px solid rgba(203, 213, 225, 0.35);
+}
+
+/* ===================== 02. TITRES ===================== */
+.section-titre {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.section-titre p {
+    color: #0f766e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-titre h2 {
+    margin-top: 5px;
+    color: #0f172a;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.section-titre h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin: 15px auto 0;
+    border-radius: 5px;
+    background-color: #14b8a6;
+}
+
+/* ===================== 03. NAVIGATION ===================== */
+.entete {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(15, 23, 42, 0.96);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+    backdrop-filter: blur(12px);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80px;
+    gap: 20px;
+}
+
+.logo {
+    flex-shrink: 0;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #14b8a6;
+}
+
+.liens {
+    margin-left: auto;
+}
+
+.liens ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+}
+
+.liens li {
+    flex-shrink: 0;
+}
+
+.liens a {
+    position: relative;
+    display: block;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: color 0.3s;
+}
+
+.liens a:hover,
+.liens a.actif {
+    color: #14b8a6;
+}
+
+.liens a.actif::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -7px;
+    left: 0;
+    height: 3px;
+    border-radius: 5px;
+    background-color: #14b8a6;
+}
+
+.menu-bouton {
+    display: none;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ===================== 04. BOUTONS ===================== */
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 22px;
+    border: 2px solid #14b8a6;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(20, 184, 166, 0.12);
+    transition: 0.3s ease;
+}
+
+.principal-bouton {
+    background-color: #14b8a6;
+    color: #0f172a;
+}
+
+.principal-bouton:hover {
+    border-color: #0f766e;
+    background-color: #0f766e;
+    color: white;
+}
+
+.secondaire-bouton,
+.contour-bouton {
+    background-color: transparent;
+    color: #14b8a6;
+}
+
+.secondaire-bouton:hover,
+.contour-bouton:hover {
+    background-color: #14b8a6;
+    color: #0f172a;
+}
+
+/* ===================== 05. ACCUEIL ===================== */
+.accueil {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    min-height: 100vh;
+    padding: 130px 0 60px;
+    background: linear-gradient(135deg, #0f172a, #172554);
+}
+
+.accueil::before,
+.accueil::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    pointer-events: none;
+}
+
+.accueil::before {
+    z-index: -2;
+    background: url("../images/profil.jpeg") right 62% / auto 220% no-repeat;
+    filter: grayscale(1);
+}
+
+.accueil::after {
+    z-index: -1;
+    background:
+        linear-gradient(
+            90deg,
+            #0f172a 0%,
+            #0f172a 30%,
+            rgba(15, 23, 42, 0.94) 44%,
+            rgba(15, 23, 42, 0.72) 58%,
+            rgba(15, 23, 42, 0.28) 82%,
+            rgba(27, 67, 107, 0.38) 100%
+        );
+}
+
+.accueil-contenu {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+}
+
+.accueil-texte {
+    max-width: 620px;
+}
+
+.bienvenue {
+    margin-bottom: 10px;
+    color: #14b8a6;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.accueil h1 {
+    margin-bottom: 10px;
+    color: white;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.accueil h1 span {
+    display: inline;
+    color: #14b8a6;
+}
+
+.accueil h2 {
+    margin-bottom: 20px;
+    color: #cbd5e1;
+    font-size: 24px;
+}
+
+.specialite {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 14px;
+    border: 1px solid #14b8a6;
+    border-radius: 20px;
+    color: #14b8a6;
+}
+
+.description {
+    max-width: 600px;
+    margin-bottom: 30px;
+    color: #cbd5e1;
+}
+
+.accueil-boutons,
+.social-liens,
+.apropos-boutons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-liens {
+    margin-top: 30px;
+}
+
+.social-liens a,
+.pied-liens a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border: 2px solid #14b8a6;
+    border-radius: 50%;
+    color: #14b8a6;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-liens a:hover,
+.pied-liens a:hover {
+    background-color: #14b8a6;
+    color: #0f172a;
+    transform: translateY(-4px);
+}
+
+/* ===================== 06. PAGE BANNER ===================== */
+.page-banniere {
+    padding: 150px 0 70px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(20, 184, 166, 0.18), transparent 25%),
+        linear-gradient(135deg, #0f172a, #172554);
+    text-align: center;
+}
+
+.page-banniere > .conteneur > p {
+    color: #14b8a6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.page-banniere h1 {
+    color: white;
+    font-size: 45px;
+}
+
+.fil-ariane {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #cbd5e1;
+}
+
+.fil-ariane a {
+    color: #14b8a6;
+}
+
+/* ===================== 07. A PROPOS ===================== */
+.apropos {
+    background-color: white;
+}
+
+.apropos-contenu {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+}
+
+.apropos-texte h3,
+.information-carte h3,
+.contact-information h3,
+.video-texte h3 {
+    margin-bottom: 20px;
+    color: #0f172a;
+    font-size: 25px;
+}
+
+.apropos-texte p {
+    margin-bottom: 18px;
+}
+
+.qualites,
+.etiquettes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.qualites {
+    margin-top: 25px;
+}
+
+.qualites span,
+.etiquettes span {
+    padding: 6px 11px;
+    border-radius: 16px;
+    background-color: #e2e8f0;
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.information-carte {
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #0f172a;
+    color: #cbd5e1;
+}
+
+.information-carte h3 {
+    color: white;
+}
+
+.information-carte ul {
+    display: grid;
+    gap: 18px;
+}
+
+.information-carte li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #334155;
+}
+
+.information-carte li:last-child {
+    border-bottom: none;
+}
+
+.information-carte li > i {
+    color: #14b8a6;
+    font-size: 20px;
+}
+
+.information-carte strong,
+.information-carte span {
+    display: block;
+}
+
+.information-carte strong {
+    color: white;
+}
+
+.detail-grille {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.apropos-page-image {
+    overflow: hidden;
+    border: 5px solid #14b8a6;
+    border-radius: 20px;
+    background-color: #f1f5f9;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.15);
+}
+
+.detail-photo {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center 35%;
+    transform: scale(1.08);
+}
+
+.apropos-libelle {
+    color: #0f766e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.apropos-details h2 {
+    margin: 5px 0 20px;
+    color: #0f172a;
+    font-size: 35px;
+}
+
+.apropos-details h3 {
+    margin: 25px 0 15px;
+    color: #0f172a;
+    font-size: 22px;
+}
+
+.apropos-details > p {
+    margin-bottom: 15px;
+}
+
+.apropos-boutons {
+    margin-top: 30px;
+}
+
+/* ===================== 08. LANGUES / INTERETS ===================== */
+.langues-section {
+    background-color: #f8fafc;
+}
+
+.langues-conteneur {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.langue-carte,
+.interet-carte {
+    padding: 30px 25px;
+    border: 1px solid #dbe8ed;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+    transition: 0.3s ease;
+}
+
+.langue-carte {
+    text-align: center;
+}
+
+.langue-carte:hover,
+.interet-carte:hover {
+    border-color: #14b8a6;
+    transform: translateY(-7px);
+}
+
+.langue-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background-color: #ccfbf1;
+    color: #0f766e;
+    font-size: 28px;
+}
+
+.langue-carte h3 {
+    margin-bottom: 7px;
+    color: #0f172a;
+    font-size: 22px;
+}
+
+.langue-carte p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.interets-section {
+    background-color: #ecfeff;
+}
+
+.interets-conteneur {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.interet-carte > i {
+    color: #14b8a6;
+    font-size: 40px;
+}
+
+.interet-carte h3 {
+    margin: 15px 0 10px;
+    color: #0f172a;
+}
+
+/* ===================== 09. COMPETENCES ===================== */
+.competences {
+    background-color: #ecfeff;
+}
+
+.competences-conteneur {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.competence-carte {
+    padding: 30px 25px;
+    border: 1px solid #dbe8ed;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    transition: 0.3s ease;
+}
+
+.competence-carte:hover {
+    transform: translateY(-8px);
+    border-color: #14b8a6;
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
+}
+
+.competence-icone {
+    color: #0f766e;
+    font-size: 40px;
+}
+
+.competence-carte h3 {
+    margin: 15px 0;
+    color: #0f172a;
+}
+
+/* ===================== 10. EXPERIENCES ===================== */
+.experiences-introduction {
+    padding-bottom: 50px;
+    background-color: white;
+}
+
+.experiences-introduction-texte {
+    max-width: 850px;
+    margin: -20px auto 0;
+    color: #475569;
+    font-size: 17px;
+    text-align: center;
+}
+
+.experience {
+    background-color: #ecfeff;
+}
+
+.experiences-liste {
+    display: grid;
+    gap: 35px;
+}
+
+.experience-carte {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 35px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 35px;
+    border: 1px solid #dbe8ed;
+    border-left: 6px solid #14b8a6;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.1);
+    transition: 0.3s;
+}
+
+.experience-carte:hover {
+    transform: translateY(-5px);
+}
+
+.experience-date,
+.experience-type {
+    color: #0f766e;
+    font-weight: bold;
+}
+
+.experience-date {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding-top: 5px;
+}
+
+.experience-type {
+    margin-bottom: 5px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.experience-details h2 {
+    margin-bottom: 5px;
+    color: #0f172a;
+    font-size: 26px;
+}
+
+.experience-details h3 {
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+.experience-details h4 {
+    margin: 23px 0 12px;
+    color: #0f172a;
+}
+
+.experience-information {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 17px;
+    border-radius: 10px;
+    background-color: #f8fafc;
+}
+
+.experience-taches {
+    display: grid;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.experience-taches li {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.experience-taches i,
+.experience-details h3 i {
+    color: #14b8a6;
+}
+
+.experience-lien,
+.projet-lien,
+.evenement-lien,
+.certification-lien {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 22px;
+    color: #0f766e;
+    font-weight: bold;
+}
+
+.experience-lien:hover,
+.projet-lien:hover,
+.evenement-lien:hover,
+.certification-lien:hover {
+    color: #14b8a6;
+}
+
+.acquise-competences-section {
+    background-color: white;
+}
+
+.acquise-competences-conteneur {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.acquise-competence-carte {
+    padding: 28px 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    background-color: #f8fafc;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.acquise-competence-carte:hover {
+    border-color: #14b8a6;
+    background-color: white;
+    transform: translateY(-6px);
+}
+
+.acquise-competence-carte > i {
+    color: #14b8a6;
+    font-size: 39px;
+}
+
+/* ===================== 11. PROJETS ===================== */
+.projets {
+    background-color: #ecfeff;
+}
+
+.projets-conteneur {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 32px;
+}
+
+.principal-projets-conteneur {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.projet-carte {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #dbe8ed;
+    border-radius: 22px;
+    background-color: white;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.projet-carte:hover {
+    transform: translateY(-8px);
+    border-color: #14b8a6;
+    box-shadow: 0 18px 38px rgba(15, 23, 42, 0.14);
+}
+
+.projet-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 230px;
+    padding: 18px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #dffbf7 0%, #eef5ff 100%);
+}
+
+.projet-image img {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: contain;
+    object-position: center;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+    transition: transform 0.35s ease;
+}
+
+.projet-carte:hover .projet-image img {
+    transform: scale(1.04);
+}
+
+/* Agrandit les captures verticales, comme Senior Care */
+.projet-carte[id="senior-care"] .projet-image img,
+.projet-carte[id="senior"] .projet-image img {
+    transform: scale(1.28);
+}
+
+.projet-carte[id="senior-care"]:hover .projet-image img,
+.projet-carte[id="senior"]:hover .projet-image img {
+    transform: scale(1.32);
+}
+
+.projet-type {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    padding: 7px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 999px;
+    background-color: #14b8a6;
+    color: #0f172a;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 5px 14px rgba(15, 23, 42, 0.12);
+}
+
+.projet-contenu {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.projet-contenu h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.projet-contenu p {
+    margin-bottom: 16px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.projet-lien {
+    align-self: center;
+    margin-top: auto;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background-color: #e8fbf8;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.projet-lien:hover {
+    background-color: #0f766e;
+    color: white;
+}
+
+.projets-bouton-conteneur,
+.centre-bouton {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* ===================== 12. VIDEO ===================== */
+.video-section {
+    background-color: #0f172a;
+}
+
+.clair-titre h2 {
+    color: white;
+}
+
+.video-contenu {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    align-items: center;
+    gap: 70px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.video-texte h3 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 28px;
+}
+
+.video-texte p {
+    margin-bottom: 15px;
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.video-conteneur {
+    width: 100%;
+    max-width: 380px;
+    height: 560px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 4px solid #14b8a6;
+    border-radius: 18px;
+    background-color: black;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.video-conteneur video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background-color: black;
+}
+
+/* ===================== 13. CONTACT ===================== */
+.contact {
+    background-color: #f8fafc;
+}
+
+.contact-contenu {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 40px;
+}
+
+.contact-information {
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #0f172a;
+    color: #cbd5e1;
+}
+
+.contact-information h3,
+.contact-information strong {
+    color: white;
+}
+
+.contact-information > p {
+    margin-bottom: 25px;
+}
+
+.contact-information ul {
+    display: grid;
+    gap: 20px;
+}
+
+.contact-information li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-information li > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #134e4a;
+    color: #14b8a6;
+}
+
+.contact-information strong,
+.contact-information span,
+.contact-information a {
+    display: block;
+}
+
+.contact-formulaire {
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.1);
+}
+
+.formulaire-groupe {
+    margin-bottom: 18px;
+}
+
+.formulaire-groupe label {
+    display: block;
+    margin-bottom: 6px;
+    color: #0f172a;
+    font-weight: bold;
+}
+
+.formulaire-groupe input,
+.formulaire-groupe textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 16px;
+}
+
+.formulaire-groupe input:focus,
+.formulaire-groupe textarea:focus {
+    border-color: #14b8a6;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.15);
+}
+
+.formulaire-groupe textarea {
+    resize: vertical;
+}
+
+/* ===================== 14. PARCOURS ===================== */
+.parcours-section {
+    background-color: #f8fafc;
+}
+
+.academique-chronologie {
+    position: relative;
+    display: grid;
+    gap: 30px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.academique-chronologie::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 165px;
+    width: 3px;
+    background-color: #ccfbf1;
+}
+
+.academique-carte {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 45px;
+}
+
+.academique-date {
+    padding-top: 24px;
+    color: #0f766e;
+    font-weight: bold;
+    text-align: right;
+}
+
+.academique-contenu {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 20px;
+    padding: 28px;
+    border: 1px solid #dbe8ed;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.academique-icone,
+.certification-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #14b8a6;
+    color: #0f172a;
+}
+
+.academique-icone {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.academique-statut {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 4px 11px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.actuel-statut {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.obtenu-statut {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.academique-etiquettes,
+.certification-etiquettes,
+.evenement-competences,
+.matiere-technologies,
+.passion-avantages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.academique-etiquettes span,
+.certification-etiquettes span,
+.evenement-competences span,
+.matiere-technologies span,
+.passion-avantages span {
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: #e2e8f0;
+    color: #0f172a;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.afficher-diplome-bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 22px;
+    padding: 10px 17px;
+    border: 2px solid #14b8a6;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #0f766e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.certification-section {
+    background-color: #ecfeff;
+}
+
+.certification-carte {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 25px;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 32px;
+    border: 1px solid #dbe8ed;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.certification-icone {
+    width: 75px;
+    height: 75px;
+    border-radius: 15px;
+    background-color: #0f172a;
+    color: #14b8a6;
+    font-size: 35px;
+}
+
+.diplome-fenetre {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.diplome-fenetre.ouvert {
+    display: flex;
+}
+
+.fenetre-voile {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.85);
+}
+
+.fenetre-contenu {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.fenetre-entete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.fenetre-fermer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.fenetre-corps {
+    max-height: calc(90vh - 75px);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.fenetre-corps img {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+}
+
+body.fenetre-ouvert {
+    overflow: hidden;
+}
+
+/* ===================== 15. EVENEMENTS ===================== */
+.evenements-introduction,
+.matieres-introduction,
+.passions-introduction {
+    padding-bottom: 50px;
+    background-color: white;
+}
+
+.evenements-introduction-texte,
+.matieres-introduction-texte,
+.passions-introduction-texte {
+    max-width: 850px;
+    margin: -20px auto 0;
+    color: #475569;
+    font-size: 17px;
+    text-align: center;
+}
+
+.evenements-section,
+.matieres-section,
+.passions-section,
+.quiz-section,
+.iit-avantages-section {
+    background-color: #ecfeff;
+}
+
+.evenements-conteneur {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.passions-conteneur,
+.iit-avantages-conteneur {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.evenement-carte,
+.passion-carte {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.1);
+    transition: 0.3s;
+}
+
+.evenement-carte {
+    border: 1px solid #dbe8ed;
+    border-top: 4px solid #14b8a6;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.evenement-carte:hover {
+    transform: translateY(-6px);
+    border-color: #14b8a6;
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
+}
+
+.passion-carte:hover {
+    transform: translateY(-7px);
+}
+
+.evenement-image,
+.passion-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.evenement-image img,
+.passion-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.evenement-categorie,
+.passion-categorie {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #14b8a6;
+    color: #0f172a;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.evenement-contenu,
+.passion-contenu {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.evenement-contenu {
+    gap: 14px;
+    padding: 28px;
+}
+
+.evenement-date {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    background-color: #ccfbf1;
+    color: #0f766e;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.evenement-contenu h2 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.evenement-contenu h3 {
+    margin: 0;
+    color: #0f766e;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.evenement-contenu p {
+    margin: 0;
+    color: #475569;
+    line-height: 1.7;
+}
+
+.evenement-competences {
+    margin-top: auto;
+    padding-top: 4px;
+}
+
+.evenement-lien {
+    align-self: flex-start;
+}
+
+.evenement-avantages-conteneur,
+.qualites-conteneur {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.evenement-avantage-carte,
+.qualite-carte,
+.iit-avantage-carte {
+    padding: 28px;
+    border: 1px solid #dbe8ed;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.evenement-avantage-carte:hover,
+.qualite-carte:hover,
+.iit-avantage-carte:hover {
+    transform: translateY(-6px);
+    border-color: #14b8a6;
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
+}
+
+/* ===================== 16. MATIERES ===================== */
+.matieres-conteneur {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.matiere-carte {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 20px;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.1);
+}
+
+.matiere-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border-radius: 15px;
+    background-color: #ccfbf1;
+    color: #0f766e;
+    font-size: 28px;
+}
+
+.matiere-liste {
+    display: grid;
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.matiere-liste li,
+.matiere-projet {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.matiere-projet {
+    padding: 15px;
+    border-left: 4px solid #14b8a6;
+    border-radius: 8px;
+    background-color: #f8fafc;
+}
+
+.matieres-projets-contenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+    border-radius: 18px;
+    background-color: #0f172a;
+    color: white;
+}
+
+/* ===================== 17. PASSIONS ===================== */
+.passion-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin: 0 0 16px;
+    border: 5px solid white;
+    border-radius: 50%;
+    background-color: #0f172a;
+    color: #14b8a6;
+    font-size: 24px;
+}
+
+.qualite-carte {
+    position: relative;
+    overflow: hidden;
+}
+
+.qualite-numero {
+    position: absolute;
+    top: -10px;
+    right: 12px;
+    color: rgba(20, 184, 166, 0.14);
+    font-size: 68px;
+    font-weight: bold;
+}
+
+.passion-citation-section,
+.temoignage-statistiques-section {
+    background: linear-gradient(135deg, #0f172a, #172554);
+}
+
+.passion-citation {
+    max-width: 850px;
+    margin: 0 auto;
+    color: white;
+    text-align: center;
+}
+
+/* ===================== 18. QUIZ ===================== */
+.quiz-introduction {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #f8fafc;
+}
+
+.quiz-principal-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    border-radius: 20px;
+    background-color: #0f172a;
+    color: #14b8a6;
+    font-size: 38px;
+}
+
+.quiz-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 850px;
+    margin: 25px auto 0;
+}
+
+.quiz-formulaire {
+    display: grid;
+    gap: 25px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.question-carte {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.08);
+}
+
+.question-carte.sans-question {
+    border-color: #f59e0b;
+}
+
+.reponse-choix {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 15px;
+    margin-top: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background-color: #f8fafc;
+    cursor: pointer;
+}
+
+.reponse-choix.correcte-reponse {
+    border-color: #22c55e;
+    background-color: #dcfce7;
+}
+
+.reponse-choix.incorrecte-reponse {
+    border-color: #ef4444;
+    background-color: #fee2e2;
+}
+
+.quiz-resultat {
+    display: none;
+    max-width: 850px;
+    margin: 40px auto 0;
+    padding: 32px;
+    border-radius: 15px;
+    background-color: #0f172a;
+    color: white;
+}
+
+.quiz-resultat.afficher {
+    display: block;
+}
+
+/* ===================== 19. TEMOIGNAGE ===================== */
+.temoignage-section {
+    background-color: #f8fafc;
+}
+
+.temoignage-principal-carte,
+.temoignage-carte-simple {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px;
+    overflow: hidden;
+    border: 1px solid #dbe8ed;
+    border-left: 6px solid #14b8a6;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.09);
+}
+
+.temoignage-texte p,
+.temoignage-texte-simple p {
+    margin-bottom: 18px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.temoignage-auteur,
+.temoignage-auteur-simple {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.iit-avantage-carte {
+    text-align: center;
+}
+
+.iit-avantage-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    border-radius: 17px;
+    background-color: #0f172a;
+    color: #14b8a6;
+    font-size: 29px;
+}
+
+.clair-section-titre p,
+.clair-section-titre h2 {
+    color: white;
+}
+
+.temoignage-statistiques {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.statistique-carte {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 28px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(8px);
+}
+
+.statistique-carte i {
+    margin-bottom: 14px;
+    color: #14b8a6;
+    font-size: 34px;
+}
+
+.statistique-carte strong {
+    margin-bottom: 4px;
+    font-size: 20px;
+}
+
+.statistique-carte span {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.temoignage-conclusion-section {
+    background-color: white;
+}
+
+.temoignage-conclusion {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    align-items: center;
+    gap: 28px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 38px;
+    border: 1px solid #dbe8ed;
+    border-left: 6px solid #14b8a6;
+    border-radius: 18px;
+    background-color: #f8fafc;
+}
+
+.conclusion-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #0f172a;
+    color: #14b8a6;
+    font-size: 30px;
+}
+
+.conclusion-libelle {
+    color: #0f766e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.temoignage-conclusion h2 {
+    margin: 5px 0 12px;
+    color: #0f172a;
+}
+
+/* ===================== 20. FOOTER ===================== */
+.pied {
+    padding: 25px 0;
+    border-top: 1px solid rgba(20, 184, 166, 0.15);
+    background: linear-gradient(135deg, #080f1e, #0f172a);
+    color: #cbd5e1;
+}
+
+.pied-contenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.pied-liens {
+    display: flex;
+    gap: 10px;
+}
+
+.pied-liens a {
+    width: 40px;
+    height: 40px;
+}
+
+.retour-vers-haut {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #14b8a6;
+    color: #0f172a;
+    font-size: 20px;
+}
+
+/* ===================== 21. RESPONSIVE ===================== */
+@media screen and (max-width: 1250px) {
+    .menu-bouton {
+        display: block;
+    }
+
+    .liens {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        display: none;
+        width: 100%;
+        max-height: calc(100vh - 80px);
+        padding: 25px;
+        overflow-y: auto;
+        background-color: #0f172a;
+    }
+
+    .liens.ouvert {
+        display: block;
+    }
+
+    .liens ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .liens li,
+    .liens a {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 950px) {
+    .apropos-contenu,
+    .detail-grille,
+    .video-contenu,
+    .contact-contenu {
+        grid-template-columns: 1fr;
+    }
+
+    .accueil-contenu {
+        text-align: center;
+    }
+
+    .accueil {
+        min-height: 80vh;
+    }
+
+    .accueil h1 {
+        font-size: 42px;
+    }
+
+    .accueil::before {
+        background-size: auto 72%;
+        background-position: right bottom;
+    }
+
+    .accueil-texte {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .accueil-boutons,
+    .social-liens {
+        justify-content: center;
+    }
+
+    .competences-conteneur,
+    .projets-conteneur,
+    .evenements-conteneur,
+    .passions-conteneur,
+    .iit-avantages-conteneur,
+    .contenu-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .principal-projets-conteneur,
+    .matieres-conteneur {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-carte {
+        grid-template-columns: 1fr;
+    }
+
+    .video-contenu {
+        gap: 35px;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .section {
+        padding: 70px 0;
+    }
+
+    .accueil h1 {
+        font-size: 36px;
+    }
+
+    .accueil {
+        min-height: 75vh;
+    }
+
+    .accueil::before {
+        background-size: auto 56%;
+        background-position: right bottom;
+    }
+
+    .accueil::after {
+        background: linear-gradient(
+            90deg,
+            rgba(15, 23, 42, 0.98) 0%,
+            rgba(15, 23, 42, 0.92) 45%,
+            rgba(15, 23, 42, 0.58) 100%
+        );
+    }
+
+    .section-titre h2,
+    .page-banniere h1 {
+        font-size: 30px;
+    }
+
+    .competences-conteneur,
+    .projets-conteneur,
+    .evenements-conteneur,
+    .passions-conteneur,
+    .qualites-conteneur,
+    .iit-avantages-conteneur,
+    .contenu-grille,
+    .langues-conteneur,
+    .acquise-competences-conteneur,
+    .quiz-information {
+        grid-template-columns: 1fr;
+    }
+
+    .projet-carte,
+    .evenement-carte,
+    .passion-carte {
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .projet-image {
+        height: 250px;
+    }
+
+    .temoignage-statistiques {
+        grid-template-columns: 1fr;
+    }
+
+    .temoignage-conclusion {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .conclusion-icone {
+        margin: 0 auto;
+    }
+
+    .experience-information,
+    .academique-carte,
+    .academique-contenu,
+    .certification-carte,
+    .matiere-carte {
+        grid-template-columns: 1fr;
+    }
+
+    .academique-chronologie::before {
+        display: none;
+    }
+
+    .academique-date {
+        text-align: left;
+    }
+
+    .video-conteneur {
+        max-width: 320px;
+        height: 500px;
+    }
+
+    .pied-contenu,
+    .matieres-projets-contenu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bouton {
+        width: 100%;
+    }
+}

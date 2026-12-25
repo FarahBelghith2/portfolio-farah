@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dffbf7"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0f172a" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#bg)"/>
+  <circle cx="735" cy="70" r="95" fill="#14b8a6" opacity=".10"/>
+  <circle cx="85" cy="450" r="120" fill="#60a5fa" opacity=".10"/>
+
+  <g filter="url(#shadow)">
+    <rect x="76" y="55" width="648" height="390" rx="18" fill="#ffffff"/>
+    <rect x="76" y="55" width="648" height="72" rx="18" fill="url(#header)"/>
+    <rect x="76" y="108" width="648" height="19" fill="#1e3a5f"/>
+
+    <circle cx="106" cy="91" r="9" fill="#14b8a6"/>
+    <text x="126" y="98" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700">FormationHub</text>
+
+    <circle cx="680" cy="91" r="18" fill="#14b8a6"/>
+    <text x="680" y="97" fill="#0f172a" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700">FB</text>
+
+    <rect x="76" y="127" width="150" height="318" fill="#f8fafc"/>
+    <text x="104" y="168" fill="#64748b" font-family="Arial, sans-serif" font-size="12" font-weight="700">MENU</text>
+
+    <g font-family="Arial, sans-serif" font-size="14" fill="#334155">
+      <rect x="94" y="184" width="114" height="38" rx="8" fill="#ccfbf1"/>
+      <text x="114" y="208" fill="#0f766e" font-weight="700">Formations</text>
+      <text x="114" y="247">Mes réservations</text>
+      <text x="114" y="287">Calendrier</text>
+      <text x="114" y="327">Participants</text>
+    </g>
+
+    <text x="252" y="168" fill="#0f172a" font-family="Arial, sans-serif" font-size="24" font-weight="700">Réserver une formation</text>
+    <text x="252" y="193" fill="#64748b" font-family="Arial, sans-serif" font-size="13">Choisissez une formation et un créneau disponible</text>
+
+    <g>
+      <rect x="252" y="215" width="210" height="196" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+      <rect x="252" y="215" width="210" height="72" rx="12" fill="#ccfbf1"/>
+      <circle cx="357" cy="251" r="25" fill="#14b8a6"/>
+      <path d="M345 251l8 8 16-17" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="270" y="314" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" font-weight="700">Développement Web</text>
+      <text x="270" y="337" fill="#64748b" font-family="Arial, sans-serif" font-size="12">Vendredi · 09h00</text>
+      <rect x="270" y="352" width="174" height="42" rx="8" fill="#0f172a"/>
+      <text x="357" y="378" fill="#ffffff" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700">Réserver</text>
+    </g>
+
+    <g>
+      <rect x="482" y="215" width="216" height="196" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+      <rect x="482" y="215" width="216" height="72" rx="12" fill="#dbeafe"/>
+      <rect x="536" y="232" width="108" height="38" rx="19" fill="#60a5fa"/>
+      <rect x="552" y="246" width="76" height="10" rx="5" fill="#ffffff" opacity=".9"/>
+      <circle cx="552" cy="246" r="14" fill="#ffffff" opacity=".9"/>
+      <text x="500" y="314" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" font-weight="700">Base de données</text>
+      <text x="500" y="337" fill="#64748b" font-family="Arial, sans-serif" font-size="12">Samedi · 14h00</text>
+      <rect x="500" y="352" width="180" height="42" rx="8" fill="#14b8a6"/>
+      <text x="590" y="378" fill="#0f172a" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700">Réserver</text>
+    </g>
+  </g>
+</svg>
